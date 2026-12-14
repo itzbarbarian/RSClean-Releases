@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RSClean Releases</title>
+<meta name="description" content="Release metadata and update manifests for RSClean, a free Windows cleanup and memory monitoring tool.">
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #0b0d12;
+    --panel: #141821;
+    --panel-2: #1a1f2b;
+    --line: #262d3b;
+    --text: #e8ecf5;
+    --muted: #9aa5b8;
+    --accent: #a06bff;
+    --accent-2: #7c4dff;
+    --ok: #35d08a;
+    --warn: #f0b34a;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background:
+      radial-gradient(1100px 520px at 12% -12%, rgba(124, 77, 255, .16), transparent 62%),
+      var(--bg);
+    color: var(--text);
+    font: 16px/1.65 "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+    min-height: 100vh;
+  }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 56px 24px 80px; }
+  header { display: flex; align-items: center; gap: 18px; margin-bottom: 40px; }
+  .mark {
+    width: 62px; height: 62px; flex: 0 0 auto;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #8b5cf6, #5b21b6 62%, #2e1065);
+    display: grid; place-items: center;
+    box-shadow: 0 10px 30px rgba(124, 77, 255, .28);
+    font-weight: 800; font-size: 30px; letter-spacing: -.02em;
+    color: #fff; user-select: none;
+  }
+  header h1 { margin: 0; font-size: 28px; letter-spacing: -.01em; }
+  header p { margin: 2px 0 0; color: var(--muted); font-size: 14px; letter-spacing: .12em; text-transform: uppercase; }
+  section { margin-top: 34px; }
+  h2 { font-size: 19px; margin: 0 0 12px; letter-spacing: -.01em; }
+  p { color: #c9d2e3; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 20px 22px;
+  }
+  .status { display: flex; gap: 12px; align-items: flex-start; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--warn); margin-top: 8px; flex: 0 0 auto; box-shadow: 0 0 0 4px rgba(240, 179, 74, .14); }
+  .status strong { display: block; margin-bottom: 2px; }
+  .status span { color: var(--muted); font-size: 14.5px; }
+  code, pre { font-family: "Cascadia Code", Consolas, "Courier New", monospace; }
+  code { background: #10131a; border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; font-size: .9em; color: #d9ccff; }
+  pre {
+    background: #0d1017;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 15px 17px;
+    overflow-x: auto;
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: #cfd8ea;
+    margin: 12px 0 0;
+  }
+  pre .ph { color: var(--warn); }
+  table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: 12.5px; text-transform: uppercase; letter-spacing: .08em; }
+  tr:last-child td { border-bottom: none; }
+  td code { white-space: nowrap; }
+  ul { margin: 10px 0 0; padding-left: 20px; color: #c9d2e3; }
+  li { margin: 5px 0; }
+  .muted { color: var(--muted); font-size: 14px; }
+  footer { margin-top: 46px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13.5px; display: flex; flex-wrap: wrap; gap: 8px 22px; }
+  a { color: #bda2ff; text-decoration: none; }
+  a:hover, a:focus { text-decoration: underline; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+  .pill { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; letter-spacing: .03em; border: 1px solid var(--line); color: var(--muted); background: var(--panel-2); }
+  @media (max-width: 560px) {
+    .wrap { padding: 36px 18px 60px; }
+    header { gap: 14px; }
+    .mark { width: 52px; height: 52px; font-size: 25px; border-radius: 13px; }
+    header h1 { font-size: 23px; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header>
+    <div class="mark" aria-hidden="true">R</div>
+    <div>
+      <h1>RSClean Releases</h1>
+      <p>Release metadata</p>
+    </div>
+  </header>
+
+  <p>
+    This site publishes update metadata for <strong>RSClean</strong>, a free Windows cleanup
+    and memory monitoring tool. The application source code is private; only release
+    manifests and documentation are hosted here.
+  </p>
+
+  <section aria-labelledby="status-h">
+    <h2 id="status-h">Channel status</h2>
+    <div class="card">
+      <div class="status">
+        <span class="dot" aria-hidden="true"></span>
+        <div>
+          <strong>Stable channel: not published yet</strong>
+          <span>
+            No stable release has been published. The current application build is
+            <code>1.1.0-rc.1</code>, a release candidate. A stable <code>latest.json</code>
+            appears only after the first stable release passes verification.
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="endpoint-h">
+    <h2 id="endpoint-h">Stable manifest endpoint</h2>
+    <p class="muted">
+      Replace <span class="ph">&lt;GITHUB_USERNAME&gt;</span> with the owner of this repository.
+      The URL becomes live after GitHub Pages is enabled and the first manifest is committed.
+    </p>
+    <pre>https://<span class="ph">&lt;GITHUB_USERNAME&gt;</span>.github.io/RSClean-Releases/stable/latest.json</pre>
+    <p class="muted" style="margin-top:12px">
+      Template, not a live manifest:
+      <a href="stable/latest.json.example">stable/latest.json.example</a>
+    </p>
+  </section>
+
+  <section aria-labelledby="contents-h">
+    <h2 id="contents-h">What is published here</h2>
+    <div class="card">
+      <table>
+        <thead>
+          <tr><th>Path</th><th>Contents</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>stable/latest.json</code></td>
+            <td>Stable update manifest, generated from a verified release ZIP. Added only when a stable release exists.</td>
+          </tr>
+          <tr>
+            <td><code>stable/latest.json.example</code></td>
+            <td>Schema-accurate template with placeholders. Never served as <code>latest.json</code>.</td>
+          </tr>
+          <tr>
+            <td><code>prerelease/</code></td>
+            <td>Reserved for future prerelease metadata. The 1.1.0-rc.1 client reads the stable channel only.</td>
+          </tr>
+          <tr>
+            <td><code>index.html</code></td>
+            <td>This page.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="verify-h">
+    <h2 id="verify-h">How updates are verified</h2>
+    <div class="card">
+      <ul>
+        <li>The manifest must be served over HTTPS and must identify the product as <code>RSClean</code>.</li>
+        <li>Version, channel and release notes are validated before anything is downloaded.</li>
+        <li>The package URL must be absolute HTTPS; the declared size must be positive and exact.</li>
+        <li>The SHA-256 of the downloaded ZIP must match the manifest byte for byte.</li>
+        <li>Authenticode is checked with <code>WinVerifyTrust</code>. Invalid signatures are always refused.</li>
+        <li>Installation requires a second explicit confirmation and creates a rollback backup first.</li>
+      </ul>
+      <p class="muted" style="margin-bottom:0">
+        Release packages are currently unsigned. SmartScreen may warn on first run; that is
+        expected. Never disable system protections to install software.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <span class="pill">Free software</span>
+    <span>RSClean is completely free: no account, no subscription, no advertising.</span>
+    <span>Source code is not hosted in this repository.</span>
+  </footer>
+
+</main>
+</body>
+</html>

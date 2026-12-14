@@ -1,0 +1,6 @@
+{
+  "_comment": "EXAMPLE ONLY - NOT ACTIVE CONFIGURATION. Do not ship this file as updates.json until a real stable manifest is live at the URL below. Replace <GITHUB_USERNAME> with the owner of the RSClean-Releases repository, drop the _comment field, rename the file to updates.json, and place it next to RamScope.exe or at %LOCALAPPDATA%\\RamScope\\updates.json on machines that should check for updates. RSClean validates that manifestUrl is absolute HTTPS and that channel is exactly 'stable'; any other value makes the app report a configuration error and send no request.",
+  "manifestUrl": "https://<GITHUB_USERNAME>.github.io/RSClean-Releases/stable/latest.json",
+  "channel": "stable",
+  "requireAuthenticode": false
+}

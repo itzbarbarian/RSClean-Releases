@@ -1,0 +1,14 @@
+{
+  "_comment": "TEMPLATE ONLY - NOT A LIVE MANIFEST. This file intentionally fails validation: sizeBytes is 0 and sha256 is not a hash. Generate the real manifest with tools/New-RSCleanReleaseManifest.ps1 from the exact uploaded ZIP, review out/latest.json, then copy it to docs/stable/latest.json. Never rename this example to latest.json.",
+  "_expectedManifestUrl": "https://<GITHUB_USERNAME>.github.io/RSClean-Releases/stable/latest.json",
+  "product": "RSClean",
+  "version": "1.2.0",
+  "channel": "stable",
+  "releaseNotes": "Replace this text with the real, plain-text release notes for the version above. Maximum 20,000 characters. The application shows these notes before downloading an update.",
+  "asset": {
+    "name": "RSClean-1.2.0-win-x64.zip",
+    "url": "https://github.com/<GITHUB_USERNAME>/RSClean-Releases/releases/download/v1.2.0/RSClean-1.2.0-win-x64.zip",
+    "sizeBytes": 0,
+    "sha256": "<REPLACE-WITH-64-HEX-SHA256-OF-THE-ZIP>"
+  }
+}

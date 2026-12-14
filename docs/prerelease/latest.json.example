@@ -1,0 +1,13 @@
+{
+  "_comment": "TEMPLATE ONLY - NOT LIVE, NOT READ BY RSClean 1.1.0-rc.1. Reserved for a future client that supports a prerelease channel. The current updater accepts only channel 'stable' and rejects this file's channel by design. Do not copy to docs/stable/.",
+  "product": "RSClean",
+  "version": "1.2.0-rc.1",
+  "channel": "prerelease",
+  "releaseNotes": "Replace with the real prerelease notes. Maximum 20,000 characters.",
+  "asset": {
+    "name": "RSClean-1.2.0-rc.1-win-x64.zip",
+    "url": "https://github.com/<GITHUB_USERNAME>/RSClean-Releases/releases/download/v1.2.0-rc.1/RSClean-1.2.0-rc.1-win-x64.zip",
+    "sizeBytes": 0,
+    "sha256": "<REPLACE-WITH-64-HEX-SHA256-OF-THE-ZIP>"
+  }
+}
